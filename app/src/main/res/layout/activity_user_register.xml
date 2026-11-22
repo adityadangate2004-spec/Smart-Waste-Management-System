@@ -1,0 +1,115 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="User Registration"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#212121"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Card Layout -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="16dp"
+            android:elevation="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Name -->
+            <EditText
+                android:id="@+id/etName"
+                android:hint="Full Name"
+                android:background="@android:drawable/edit_text"
+                android:textColor="#000000"
+                android:padding="12dp"
+                android:layout_marginBottom="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- Email -->
+            <EditText
+                android:id="@+id/etEmail"
+                android:hint="Email Address"
+                android:background="@android:drawable/edit_text"
+                android:textColor="#000000"
+                android:inputType="textEmailAddress"
+                android:padding="12dp"
+                android:layout_marginBottom="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- Phone -->
+            <EditText
+                android:id="@+id/etPhone"
+                android:hint="Phone Number"
+                android:background="@android:drawable/edit_text"
+                android:textColor="#000000"
+                android:inputType="phone"
+                android:padding="12dp"
+                android:layout_marginBottom="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- Address -->
+            <EditText
+                android:id="@+id/etAddress"
+                android:hint="Area / Address"
+                android:background="@android:drawable/edit_text"
+                android:textColor="#000000"
+                android:padding="12dp"
+                android:layout_marginBottom="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- Lane -->
+            <EditText
+                android:id="@+id/etLane"
+                android:hint="Lane Number"
+                android:background="@android:drawable/edit_text"
+                android:textColor="#000000"
+                android:padding="12dp"
+                android:layout_marginBottom="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- Password -->
+            <EditText
+                android:id="@+id/etPassword"
+                android:hint="Password"
+                android:background="@android:drawable/edit_text"
+                android:textColor="#000000"
+                android:inputType="textPassword"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <!-- Register Button -->
+            <Button
+                android:id="@+id/btnRegister"
+                android:text="Register"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#4CAF50"
+                android:padding="14dp"
+                android:textStyle="bold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

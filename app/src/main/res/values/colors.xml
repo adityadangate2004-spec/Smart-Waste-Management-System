@@ -1,0 +1,9 @@
+<resources>
+    <color name="bg">#0D0B1F</color>
+    <color name="primary">#B39DDB</color>
+    <color name="primary_dark">#9575CD</color>
+    <color name="white">#FFFFFF</color>
+    <color name="hint">#B0B0B0</color>
+    <color name="card">#1E1B3A</color>
+    <color name="bg_main">#EEF2F7</color>
+</resources>
